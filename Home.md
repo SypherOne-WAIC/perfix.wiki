@@ -63,9 +63,9 @@ Applications included with Perfix have included:
 - **PView** — image viewer.
 - **Paint** — simple drawing application.
 - **TEdit** — text editor.
-- **PerfSet** — desktop and system settings.
+- **Preferences** — desktop and system settings.
 - **pIRC** — IRC client.
-- **Music player** — audio playback.
+- **PMusic** — audio playback.
 
 The exact set of applications may change between releases.
 
@@ -79,8 +79,6 @@ The project maintains separate package repository tracks:
 
 - **Fatcat** — used by Perfix releases 0.2.8–0.3.9.
 - **Archupd** — used by Perfix 0.4.0 and newer.
-
-A graphical PFPak Store is planned for a future release; it should not be considered an existing standard component unless it is available in the release being used.
 
 ### PLibc
 
@@ -146,7 +144,7 @@ General support for physical ARM64 computers is not yet available. Real devices 
 ### Testing Environments
 
 QEMU is the preferred environment for development and testing because it provides reproducible virtual hardware configurations.
-
+Using VirtualBox for testing Perfix is not recommended and may result in lags.
 Physical hardware testing is useful, but results from one machine should not be treated as proof of compatibility with all systems.
 
 ## Development and Building
